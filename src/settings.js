@@ -4,7 +4,7 @@ export const appSettings = {
     scanCooldownMs: 1600,
     currency: "EUR",
     locale: "nl-NL",
-    miniGameFastScanDurationSeconds: 45,
+    miniGameFastScanDurationSeconds: 60,
     miniGameFastScanDurationSecondsFinishedPopupDuration: 4,
     scanTimeoutMs: 2500,
     forceManualCameraSelection: false

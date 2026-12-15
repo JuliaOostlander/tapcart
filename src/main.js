@@ -78,7 +78,9 @@ class TapCart {
             onClose: () => this.unlockScanners()
         });
 
-        this.giftCelebrationView = new GiftCelebrationView(els);
+        this.giftCelebrationView = new GiftCelebrationView(els, {
+            onClose: () => this.unlockScanners()
+        });
 
         this.manualProductTestingView = new ManualProductTestingView(els, {
             onAddProduct: productId => this.handleNormalProductScan(productId)

@@ -1,5 +1,4 @@
 import {appSettings} from "../settings.js";
-import {createCoinAmountHtml} from "../utils/formatters.js";
 
 export class MiniGameFastScanPopupView {
     constructor(elements) {
@@ -9,7 +8,6 @@ export class MiniGameFastScanPopupView {
         this.score = elements.miniGameFastScanScore;
         this.startButton = elements.miniGameFastScanStartButton;
         this.targetImage = elements.miniGameFastScanTargetImage;
-        this.targetMeta = elements.miniGameFastScanTargetMeta;
         this.targetName = elements.miniGameFastScanTargetName;
         this.timerBar = elements.miniGameFastScanTimerBar;
 
@@ -43,10 +41,6 @@ export class MiniGameFastScanPopupView {
         this.targetImage.src = product.image;
         this.targetImage.alt = product.name;
         this.targetName.textContent = product.name;
-        this.targetMeta.innerHTML = `
-        ${createCoinAmountHtml(product.price)}
-        <span>each · ${product.category}</span>
-    `;
     }
 
     isCorrectProduct(product) {

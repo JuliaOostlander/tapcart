@@ -1,5 +1,7 @@
 export class GiftCelebrationView {
-    constructor(elements) {
+    constructor(elements, handlers = {}) {
+        this.handlers = handlers;
+
         this.overlay = elements.giftFireworksOverlay;
         this.canvasContainer = elements.giftFireworksCanvas;
 
@@ -66,5 +68,15 @@ export class GiftCelebrationView {
         this.overlay.classList.remove("is-visible");
         this.overlay.classList.add("is-hidden");
         this.overlay.setAttribute("aria-hidden", "true");
+
+        this.handlers.onClose?.();
+    }
+
+    close() {
+        console.log('in close of giftcelebration view');
+
+        window.clearTimeout(this.timeoutId);
+
+        this.handlers.onClose?.();
     }
 }

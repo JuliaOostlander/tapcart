@@ -60,16 +60,6 @@
     padding: 26px;
 }
 
-.mini-game-fast-scan-target-meta {
-    margin: 0;
-    color: var(--muted);
-    font-size: .9rem;
-}
-
-.mini-game-fast-scan-target-meta .coin-price {
-    margin-right: 4px;
-}
-
 .mini-game-fast-scan-dialog {
     width: min(430px, calc(100% - 28px));
     border: 0;
@@ -95,9 +85,9 @@
     align-items: center;
     gap: 12px;
     padding: 12px;
-    border: 1px solid var(--line);
+    border: 1px solid rgba(120, 78, 0, .4);
     border-radius: 18px;
-    background: rgba(255, 255, 255, .58);
+    background: rgba(255, 196, 60, .15);
     text-align: left;
     margin-bottom: 14px;
 }
@@ -142,6 +132,14 @@
     transform-origin: left center;
     transform: scaleX(1);
     transition: transform .2s linear;
+}
+
+.mini-game-fast-scan-timer-label {
+    margin: 0 0 6px;
+    color: var(--muted);
+    font-size: .85rem;
+    font-weight: 600;
+    text-align: left;
 }
 
 .mini-game-fast-scan-score.is-pulsing {

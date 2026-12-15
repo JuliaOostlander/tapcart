@@ -5,7 +5,7 @@
     "price": 3.49,
     "category": "Household",
     "description": "A simple kitchen whisk for mixing sauces, beating eggs, whipping cream, and preparing pancake or cake batter. A useful non-food kitchen tool for everyday cooking.",
-    "image": "https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1703015640126-13fd53f0cf4b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "specialEffect": "none",
     "allergens": [],
     "nutriScore": "N/A",
@@ -32,7 +32,7 @@
     "price": 4.29,
     "category": "Drinks",
     "description": "Ground filter coffee in a medium roast style, suitable for filter coffee machines. A practical everyday coffee option inspired by Dutch supermarket own-brand coffee.",
-    "image": "https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1629248989876-07129a68946d?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "specialEffect": "none",
     "allergens": [],
     "nutriScore": "B",
@@ -59,7 +59,7 @@
     "price": 7.99,
     "category": "Magazines",
     "description": "A single issue of Flow magazine, focused on creativity, reflection, paper, mindful living, and inspiring stories. A nice non-food item for relaxed reading.",
-    "image": "https://images.unsplash.com/photo-1585241936939-be4099591252?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1466386460451-cbc548bf581b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "specialEffect": "none",
     "allergens": [],
     "nutriScore": "N/A",
@@ -81,30 +81,34 @@
     }
   },
   {
-    "id": "still-water-1-5l-001",
-    "name": "Still Water 1.5L",
-    "price": 0.89,
-    "category": "Drinks",
-    "description": "A 1.5 liter bottle of still water for everyday hydration. Suitable for home, school, work, sports, travel, or keeping in the fridge.",
-    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80",
+    "id": "low-fat-quark-001",
+    "name": "Magere Kwark",
+    "price": 1.89,
+    "category": "Dairy",
+    "description": "A 1000 gram tub of Dutch-style low-fat quark with a thick, creamy texture and a mild, slightly tangy flavor. Naturally high in protein and low in fat, suitable for breakfast, post-workout snacks, or combining with fresh fruit, granola, and honey.",
+    "image": "https://images.unsplash.com/photo-1571212515416-fef01fc43637?q=80&w=682&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "specialEffect": "none",
-    "allergens": [],
+    "allergens": [
+      "milk"
+    ],
     "nutriScore": "A",
     "tags": [
-      "water",
-      "hydrating",
-      "sugar-free",
-      "vegan"
+      "dairy",
+      "high-protein",
+      "low-fat",
+      "vegetarian",
+      "breakfast",
+      "refrigerated"
     ],
     "countryOfOrigin": "Netherlands",
     "nutrition": {
-      "energyKcal": 0,
-      "fat": 0,
-      "saturatedFat": 0,
-      "carbohydrates": 0,
-      "sugars": 0,
-      "protein": 0,
-      "salt": 0
+      "energyKcal": 58,
+      "fat": 0.2,
+      "saturatedFat": 0.1,
+      "carbohydrates": 3.5,
+      "sugars": 3.5,
+      "protein": 10.5,
+      "salt": 0.1
     }
   }
 ]
