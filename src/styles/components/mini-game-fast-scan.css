@@ -106,6 +106,7 @@
     flex-direction: column;
     justify-content: center;
     min-width: 0;
+    text-align: center;
 }
 
 #mini-game-fast-scan-reader {

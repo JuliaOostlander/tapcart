@@ -64,8 +64,15 @@ export class ProductService {
         return product?.specialEffect == specialEffect.DISCOUNT_CARD;
     }
 
-    getRandomProduct() {
-        const index = Math.floor(Math.random() * this.getTotalAmountOfProducts());
-        return this.findByIndex(index);
+    getRandomProduct(previousProductId = null) {
+        const totalAmountOfProducts = this.getTotalAmountOfProducts();
+        let product;
+
+        do {
+            const index = Math.floor(Math.random() * totalAmountOfProducts);
+            product = this.findByIndex(index);
+        } while (totalAmountOfProducts > 1 && product.id === previousProductId);
+
+        return product;
     }
 }

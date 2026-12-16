@@ -281,7 +281,9 @@ class TapCart {
 
             this.miniGameFastScanView.increaseScore();
             this.miniGameFastScanView.setTargetProduct(
-                this.miniGameProductService.getRandomProduct()
+                this.miniGameProductService.getRandomProduct(
+                    this.miniGameFastScanView.currentProduct?.id
+                )
             );
             return;
         }

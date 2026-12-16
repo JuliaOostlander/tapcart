@@ -43,7 +43,6 @@ export const els = {
     miniGameFastScanScore: document.getElementById("mini-game-fast-scan-score"),
     miniGameFastScanStartButton: document.querySelector("#mini-game-fast-scan-start"),
     miniGameFastScanTargetImage: document.getElementById("mini-game-fast-scan-target-image"),
-    miniGameFastScanTargetMeta: document.getElementById("mini-game-fast-scan-target-meta"),
     miniGameFastScanTargetName: document.getElementById("mini-game-fast-scan-target-name"),
     miniGameFastScanTimerBar: document.getElementById("mini-game-fast-scan-timer-bar"),
     miniGameFastScanToggleScanner: document.querySelector("#mini-game-fast-scan-toggle-scanner"),
